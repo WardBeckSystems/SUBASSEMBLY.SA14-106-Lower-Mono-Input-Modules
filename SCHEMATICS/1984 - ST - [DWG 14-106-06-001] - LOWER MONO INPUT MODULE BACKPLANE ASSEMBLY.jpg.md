@@ -19,7 +19,7 @@ Wiki page: [Consoles](../../../../PAGES/Consoles.md)
 - **Closed boxes:** 34
 - **Dots (junctions):** 1
 
-Every curve, box, word and wire group: [1984 - ST - 14-106-06-001 - LOWER MONO INPUT MODULE BACKPLANE ASSEMBLY (traced).json](1984%20-%20ST%20-%2014-106-06-001%20-%20LOWER%20MONO%20INPUT%20MODULE%20BACKPLANE%20ASSEMBLY%20%28traced%29.json) (the CAD file: `1984 - ST - 14-106-06-001 - LOWER MONO INPUT MODULE BACKPLANE ASSEMBLY (traced).dxf`).
+Every curve, box, word and wire group: [1984 - ST - [DWG 14-106-06-001] - LOWER MONO INPUT MODULE BACKPLANE ASSEMBLY (traced).json](1984%20-%20ST%20-%20%5BDWG%2014-106-06-001%5D%20-%20LOWER%20MONO%20INPUT%20MODULE%20BACKPLANE%20ASSEMBLY%20%28traced%29.json) (the CAD file: `1984 - ST - [DWG 14-106-06-001] - LOWER MONO INPUT MODULE BACKPLANE ASSEMBLY (traced).dxf`).
 
 ## Full text
 
@@ -39,5 +39,5 @@ Io
 ## Contents (JSON)
 
 ```json
-{"file":"Consoles/1980-1989/ST console mono and st schematics for back planes/1984 - ST - 14-106-06-001 - LOWER MONO INPUT MODULE BACKPLANE ASSEMBLY.jpg","sha256":"8c25e39f7bba852a4a78eeea00b814ce98a0287c181417152dc0d9e2d3cb07c7","kind":"console","models":["ST console mono and st schematics for back planes"],"year":1984,"pages":1,"order":[{"page":1,"title_block":[{"number":"14-106-06-001","type":"component layout","title":"Lower Mono Input Module Backplane Assembly","issue":"2"}],"text":["1","ilo io","9 1 1","1","1 g"]}],"drawing":{"svg":"_traces/8c25e39f7bba852a.svg","viewBox":[2000,1414],"rotate":270,"number":"14-106-06-001","title":"Lower Mono Input Module Backplane Assembly","dtype":"06","outlines":"see _traces/8c25e39f7bba852a.svg.gz (in full in the archive copy of this note and its \"(traced).dxf\")"}}
+{"file":"Consoles/1980-1989/ST console mono and st schematics for back planes/1984 - ST - [DWG 14-106-06-001] - LOWER MONO INPUT MODULE BACKPLANE ASSEMBLY.jpg","sha256":"8c25e39f7bba852a4a78eeea00b814ce98a0287c181417152dc0d9e2d3cb07c7","kind":"console","models":["ST console mono and st schematics for back planes"],"year":1984,"pages":1,"order":[{"page":1,"title_block":[{"number":"14-106-06-001","type":"component layout","title":"Lower Mono Input Module Backplane Assembly","issue":"2"}],"text":["1","ilo io","9 1 1","1","1 g"]}],"drawing":{"svg":"_traces/8c25e39f7bba852a.svg","viewBox":[2000,1414],"rotate":270,"number":"14-106-06-001","title":"Lower Mono Input Module Backplane Assembly","dtype":"06","outlines":"see _traces/8c25e39f7bba852a.svg.gz (in full in the archive copy of this note and its \"(traced).dxf\")"}}
 ```
